@@ -1,0 +1,40 @@
+/* Global background for the app */
+body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0e7ff 0%, #f9fafb 100%);  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #374151;
+}
+
+/* Optional: subtle animated moving stripes overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.05) 10px,
+    transparent 10px,
+    transparent 20px
+  );
+  animation: stripesMove 30s linear infinite;
+  z-index: 0;
+}
+
+@keyframes stripesMove {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 100px 100px;
+  }
+}
+
+/* Ensure main content is above the overlay */
+#root > div {
+  position: relative;
+  z-index: 1;
+}

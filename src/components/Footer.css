@@ -1,0 +1,20 @@
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--nav-bg);
+  color: var(--accent-yellow);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1px;       /* Reduced vertical padding */
+  font-weight: 600;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  font-size: 0.9rem;       /* Slightly smaller font size */
+  box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.2);
+  transition: var(--transition);
+  z-index: 1000;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
